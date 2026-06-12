@@ -1,0 +1,21 @@
+<Application x:Class="GUiWinevdm.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:conv="clr-namespace:GUiWinevdm.Converters"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <conv:IconSourceConverter x:Key="IconConverter"/>
+        <Style TargetType="ScrollBar">
+            <Setter Property="Background" Value="#1E1E2E"/>
+            <Setter Property="Foreground" Value="#45475A"/>
+        </Style>
+        <Style TargetType="GridViewColumnHeader">
+            <Setter Property="Background" Value="#181825"/>
+            <Setter Property="Foreground" Value="#A6ADC8"/>
+            <Setter Property="BorderBrush" Value="#45475A"/>
+            <Setter Property="BorderThickness" Value="0,0,0,1"/>
+            <Setter Property="Padding" Value="8,6"/>
+            <Setter Property="FontSize" Value="12"/>
+        </Style>
+    </Application.Resources>
+</Application>
